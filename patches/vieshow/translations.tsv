@@ -1,0 +1,412 @@
+現正熱映	Now showing
+即將上映	Coming soon
+選電影	Movies
+選影城	Cinemas
+選座位	Choose seats
+選票種	Ticket types
+選擇座位：	Seats:
+請選擇座位數	How many seats?
+請至少選擇一個座位	Select at least one seat.
+座位	Seats
+場次	Showtimes
+影城	Cinema
+搜尋	Search
+輸入關鍵字搜尋電影	Search for a movie
+找不到符合的電影	No matching movies
+沒有符合篩選條件的場次	No showtimes match your filters.
+無法取得影城或場次資訊	Could not load cinema or showtime information.
+尚無電影簡介內容，請稍後再試。	No synopsis yet. Please try again later.
+一般票種	Standard tickets
+特殊身份票種	Concession tickets
+銀行優惠	Bank offers
+此票種暫無詳細說明。	No details available for this ticket type.
+前往結帳	Go to checkout
+結帳	Checkout
+付款方式	Payment method
+付款日期	Payment date
+付款時間	Payment time
+確認付款	Confirm payment
+線上付款	Pay online
+儲值金付款	Pay with stored balance
+已付款	Paid
+已完成訂票	Booking complete
+訂票	Book tickets
+訂單編號	Order number
+訂單紀錄	Order history
+訂單記錄	Order history
+訂票逾時	Booking timed out
+重新操作	Start over
+訂票已取消	Booking canceled
+訂單尚未完成	Order incomplete
+訂票資訊不完整	Booking information is incomplete.
+影城或場次資訊缺失，請重新選擇	Choose a cinema and showtime again.
+取得座位失敗，請稍後再試。	Could not load seats. Please try again later.
+現在離開將釋出座位，確定要中斷訂購流程嗎？	Leaving will release your seats. Cancel this booking?
+因操作已超過時限，本次交易已失效且原選座位已釋出。	Time expired. The order was canceled and your seats were released.
+目前無法確認付款結果，請稍後再試。	We could not confirm payment. Please try again later.
+付款尚未完成，請確認 LINE Pay 付款狀態。	Payment is incomplete. Check the status in LINE Pay.
+無法取得付款網址，請重新操作	Could not open the payment page. Please try again.
+我的票夾	My tickets
+票券	Tickets
+電子票券	Digital tickets
+實體票券	Paper tickets
+未使用	Unused
+取票	Collect tickets
+臨櫃取票	Collect at the counter
+取票成功	Tickets collected
+確認並付款 	Confirm and pay 
+尚未完成取票	Tickets not yet collected
+選擇取票方式	Choose how to collect tickets
+領取電子票券?	Collect digital tickets?
+領取電子票券後，將無法更換為實體票。 	Digital tickets cannot be exchanged for paper tickets. 
+取票方式選定後「無法變更」，請依您的需求選擇。	Choose carefully. You cannot change the collection method later.
+(於手機領取感應進場)	(Collect on your phone for contactless entry)
+(至自動取購票機領取)	(Collect at the ticket kiosk)
+請前往影城櫃檯，由工作人員協助取票。	Please collect your tickets at the cinema counter.
+請至影城自動/取購票機輸入序號或掃描條碼取票	Enter your reference number or scan the barcode at the ticket kiosk.
+目前沒有其他票券	No other tickets
+目前沒有電子票券	No digital tickets
+目前沒有電影票券	No movie tickets
+找不到票券資訊	Ticket information could not be found.
+帳戶內無可用票券	No eligible tickets in this account.
+確定取票	Confirm collection
+確定分票	Confirm ticket sharing
+發送票券	Send tickets
+返還票券	Return tickets
+確定返還	Confirm return
+票券歸還成功	Tickets returned
+票券歸還失敗	Could not return tickets.
+沒有可分票的票券。	No tickets are available to share.
+沒有可返還的票券。	No tickets are available to return.
+確定退票	Confirm refund
+確認退票並支付手續費	Confirm refund and pay fee
+退款未完成或已取消	Refund incomplete or canceled
+退款已取消或未完成，請稍後再試。	The refund was canceled or could not be completed. Please try again later.
+登入	Sign in
+立即登入	Sign in now
+登入會員	Member sign-in
+登入/註冊	Sign in or register
+新註冊會員	New member
+註冊新會員	Create an account
+手機號碼	Mobile number
+輸入驗證碼	Enter verification code
+驗證	Verify
+驗證中...	Verifying…
+驗證成功	Verified
+驗證失敗	Verification failed
+帳號狀態確認	Check account status
+登入後才能繼續訂票流程	Sign in to continue booking.
+尚未登入，請先登入會員	Please sign in to continue.
+登入時間逾時，請重新登入	Your session expired. Please sign in again.
+登入會員開始訂票，立即累積點數享購票優惠！	Sign in to book tickets and earn points.
+會員卡號	Membership number
+會員姓名	Member name
+會員條碼	Membership barcode
+贈品條碼	Gift barcode
+本功能僅限設有贈品活動之電影。每筆訂單限「一次領完」所有贈品，核銷後條碼即失效，恕無法拆分兌換。贈品依現場領取順序發送，數量有限，送完為止；實際供應請依影城現場為準。	For participating films only. Claim all gifts in the order at once. The barcode expires on redemption. Gifts are first come, first served, while supplies last at the cinema.
+此條碼僅供於臨櫃使用，請妥善保管，切勿將畫面截圖或提供給他人，以維護您的消費權益。	Use this barcode at the counter only. Keep it private and avoid screenshots or sharing.
+顯示贈品條碼	Show gift barcode
+會員權益	Benefits
+會員門號	Member mobile number
+登入查看會員等級	Sign in to view your membership tier.
+驗證以開啟生物辨識	Verify to enable biometrics
+請使用 Face ID/指紋驗證	Verify with Face ID or your fingerprint.
+確定	OK
+確認	Confirm
+取消	Cancel
+返回	Back
+確定離開	Leave
+確定移除	Remove
+確定要移除商品嗎？	Remove this item?
+會員	Member
+更多	More
+其他	Other
+提醒	Notice
+提示	Notice
+錯誤	Error
+好	OK
+重試	Retry
+再試一次	Try again
+完成	Done
+關閉	Close
+選擇	Select
+下一步	Next
+先看看	Keep browsing
+載入中...	Loading…
+資料載入中...	Loading…
+載入未成功	Could not load
+讀取失敗，請稍後再試	Could not load. Please try again.
+發生未知錯誤	An unexpected error occurred.
+發生錯誤，請稍後再試	Something went wrong. Please try again.
+連線錯誤	Connection error
+網路連線錯誤	Network error
+網路連線異常	Network connection issue
+連線失敗，請稍後再試	Connection failed. Please try again.
+連線逾時，請稍後再試	Connection timed out. Please try again.
+連線或伺服器發生問題，請稍後再試。	Connection or server error. Please try again later.
+請檢查您的網路狀態並重新嘗試。	Check your internet connection and try again.
+網路狀態異常，請重新檢查連線或稍後再試。	Check your internet connection or try again later.
+電話號碼登入/註冊	Sign in or register by phone
+請輸入電話號碼	Enter your phone number
+電話號碼格式錯誤	Enter a valid phone number.
+目前無法登入，請稍後再試	Could not sign in. Please try again later.
+發送失敗，請稍後再試	Could not send the code. Please try again.
+檢查中...	Checking…
+前往歸戶	Link existing account
+這是您首次以此號碼登入。若您已是威秀影城會員，請點選「前往歸戶」以同步原有的點數與權益；若您是新朋友，請點選「註冊新會員」。	First time signing in with this number? Link your existing Vie Show account to keep your points and benefits, or create a new account.
+為提供更快速便利的購票體驗，升級為以手機號碼登入。請輸入原登入帳號與密碼，進行帳號歸戶及登入升級。	Vie Show now uses your phone number to sign in. Enter your original account details to link your account.
+密碼	Password
+請輸入密碼	Enter your password
+輸入密碼	Enter password
+忘記密碼？	Forgot password?
+忘記密碼	Forgot password
+登入簡化，免記密碼！	Sign in without a password
+完成歸戶後，日後請使用手機電話號碼登入，原帳號與密碼將無法使用。	After linking your account, sign in using your mobile number. Your old username and password will no longer work.
+現行手機號碼：	Current mobile number:
+確認更新手機號碼完成歸戶	Confirm and link this phone number
+電話號碼	Phone number
+請輸入發送至 	Enter the code sent to 
+ 的驗證碼。	.
+傳送驗證碼	Send verification code
+重新傳送驗證碼	Resend verification code
+重新發送驗證碼	Resend verification code
+重新發送驗證碼 (	Resend code (
+重新發送驗證碼(	Resend code (
+秒)	s)
+已重新發送驗證碼	Verification code resent
+簡訊發送成功	Text message sent
+無法發送簡訊，請稍後再試	Could not send a text. Please try again later.
+下次登入時，請使用該電話號碼登入。	Use this phone number the next time you sign in.
+加入 iShow會員	Join iShow
+請閱讀並同意以下條款以完成帳號註冊	Read and accept the terms to finish creating your account.
+同意並繼續	Accept and continue
+不同意並取消註冊	Decline and cancel
+未設定	Not set
+目前設定	Current setting
+請輸入 Email	Enter your email address
+Email 格式不正確	Enter a valid email address.
+Email無法使用	This email address cannot be used.
+Email更新成功	Email address updated
+Email更新失敗	Could not update email address
+即將完成！請填寫您的 Email，以利接收購票通知與會員專屬回饋，開啟極致觀影體驗！	Enter your email address to receive booking updates and member offers.
+請輸入您註冊的 Email，我們將會寄送「重新設定密碼」的驗證碼給您進行密碼設定。	Enter the email address you registered with. We will send you a code to reset your password.
+請輸入正確的 Email 格式	Enter a valid email address.
+設定新密碼	Set a new password
+至少需8碼且含英數字。	Use at least 8 characters, including letters and numbers.
+新密碼	New password
+密碼需為 8 碼	Password must be 8 characters.
+密碼包含英文	Contains letters
+密碼包含數字	Contains numbers
+再次輸入新密碼	Re-enter new password
+兩次輸入的密碼不一致	The passwords do not match.
+重設密碼	Reset password
+重設密碼成功	Password reset
+密碼設定失敗	Could not set password
+帳戶設定	Account settings
+帳號	Account
+姓名	Name
+姓	Last name
+名	First name
+身分證字號	National ID number
+生日	Date of birth
+安全性	Security
+生物辨識驗證	Biometric verification
+開啟後，每次進行儲值時將進行安全驗證，確保為您本人授權，全面守護帳戶安全。	Require biometric verification each time you top up your balance.
+儲存	Save
+修改成功	Changes saved
+修改失敗	Could not save changes
+終止會員服務與刪除帳號	End membership and delete account
+帳號刪除確認	Confirm account deletion
+帳號刪除失敗	Account deletion failed
+帳號已刪除	Account deleted
+帳號已成功刪除	Account deleted
+無法刪除帳號	Cannot delete account
+刪除失敗，請稍後再試	Could not delete. Please try again.
+為確保本人操作，請輸入「刪除帳號」以進行後續流程	To confirm account deletion, type 刪除帳號 to continue.
+請閱讀並同意以下條款以完成帳號刪除	Read and accept the terms to complete account deletion.
+iShow 會員帳號刪除權益說明	iShow account deletion terms
+信用卡管理	Manage credit cards
+信用卡	Credit card
+訊息	Messages
+訊息中心	Message center
+全部	All
+系統	System
+個人	Personal
+登出	Sign out
+已登出	Signed out
+點數兌換	Redeem points
+iShow 點數	iShow points
+HAPPY GO 點數	HAPPY GO points
+儲值金	Stored balance
+儲值金支付條碼	Stored balance payment barcode
+開啟儲值金支付條碼	Show stored balance payment barcode
+線上儲值	Top up online
+前往儲值	Top up
+餘額不足，立即	Insufficient balance. 
+您的儲值金餘額不足以支付本次購票總額。請您立即前往儲值。	Your stored balance is too low to cover this order. Please top up.
+我已閱讀並同意 	I’ve read and agree to the 
+威秀影城購票規範	Vie Show ticket purchase terms
+目前餘額 	Current balance: 
+尚未綁定	Not linked
+未開通	Inactive
+年度消費金額	Annual spend
+服務條款	Terms of service
+威秀影城網站隱私權保護政策	Vie Show website privacy policy
+履約保證	Stored balance guarantee
+暫無選單資料	No menu items available
+無標題	Untitled
+項結果	 results
+簡介	Synopsis
+篩選條件	Filters
+清除篩選條件	Clear filters
+上次造訪過的	Recently visited
+目前無場次	No showtimes available
+該地區暫無影城	No cinemas in this region
+未選擇電影	No movie selected
+未選擇影城	No cinema selected
+未分類	Uncategorized
+未定	To be announced
+未知	Unknown
+不明	Unknown
+上映日	Release date
+類型	Genre
+導演	Director
+演員	Cast
+地址	Address
+電話	Phone
+影廳	Auditorium
+版本	Format
+張數	Quantity
+尚未開放售票	Tickets are not on sale yet
+無法線上購買	Unavailable online
+重新選擇	Choose again
+更改	Change
+更改並前往	Change and continue
+確認座位	Confirm seats
+銀幕	Screen
+已選取 	Selected: 
+ 個座位	 seat(s)
+ 張票	 ticket(s)
+票種選擇	Ticket selection
+已達每日購買上限	Daily purchase limit reached
+單人套票	Single-person package
+雙人套票	Two-person package
+搜尋紀錄	Search history
+清除全部	Clear all
+交易明細	Transaction details
+交易序號	Transaction reference
+總計	Total
+手續費	Processing fee
+狀態	Status
+兌換狀態	Redemption status
+加購	Add-ons
+其他商品	Other items
+取消訂單	Cancel order
+回首頁	Back to home
+已使用	Used
+待取票	Pickup
+已過期	Expired
+使用日期	Date used
+到期日期	Expires on
+已兌換	Redeemed
+未兌換	Unredeemed
+分票提醒	Ticket sharing
+分票成功	Tickets shared
+分票失敗	Could not share tickets
+退票	Refund
+退票成功	Refund complete
+退票失敗	Refund failed
+已退票	Refunded
+前往查看	View now
+已使用/過期	Past
+電影票券	Movies
+餐飲	Food
+其他票券	Other
+ 影城	Cinema
+小時	h 
+分鐘	m
+目前沒有餐飲券	No food vouchers
+ 人	 seats
+時段	Time of day
+重置	Reset
+儲值金餘額	Balance
+儲值紀錄	Top-ups
+使用紀錄	Payments
+您尚未有任何儲值金紀錄	No top-ups yet
+您尚未有任何使用紀錄	No payments yet
+此功能僅限綁定威秀影城合作之銀行優惠信用卡	Only eligible credit cards from Vie Show partner banks can be added.
+新增信用卡	Add credit card
+新增卡片	Add card
+信用卡卡號	Card number
+例如 4557 1234 5678 9010	e.g. 4557 1234 5678 9010
+新增	Add
+修改	Edit
+新增綁定威秀影城合作之銀行優惠信用卡	Add an eligible credit card from a Vie Show partner bank
+ 到期	 expiry
+剩餘時間 	Time left 
+餐飲訂購	Food & drinks
+明細	Details
+ 張票 	 ticket(s) · 
+ 份餐點	 food item(s)
+團體優待票	Group discount ticket
+紙本團票	Paper group voucher
+iShow點數	iShow points
+總點數	Total points
+點	pts
+已獲得	Earned
+到期	 expires
+目前沒有已獲得的點數紀錄	No points earned yet
+目前沒有已使用的點數紀錄	No points redeemed yet
+儲值金條碼	Stored balance barcode
+本次兌換內容	Reward details
+期限：	Expires 
+到期日: 	Expires 
+儲值成功	Top-up successful
+儲值失敗	Top-up failed
+使用儲值金購票即可享會員專屬優惠價	Get member pricing when you pay with your stored balance.
+該場次於 	This showtime goes on sale 
+ 開放售票。	.
+銀行優惠票	Bank discount ticket
+套用	Apply
+繼續操作	Keep booking
+目前沒有待取票券	No tickets to pick up
+開演前30分鐘之場次,無法線上購票。\n請改選其他場次,或至影城臨櫃/自動購票機購買。	Online sales close 30 minutes before showtime. Choose another showing or buy tickets at the cinema counter or kiosk.
+暫無電影資料	No movies available
+已售完	Sold out
+帳戶資料讀取中...	Loading account details…
+取得票券資料失敗	Could not load ticket details
+取得實體票券條碼失敗	Could not load the paper ticket barcode
+目前無可使用的電子團體優待票	No eligible digital group vouchers
+目前無可使用的兌點票或活動票	No eligible points or promo tickets
+取得活動票種失敗	Could not load promotional tickets
+設定座位失敗	Could not confirm seats
+設定票種失敗	Could not save the ticket selection
+座位分配發生錯誤：座位不足	There are too few seats available
+座位分配發生錯誤：座位不足 (團票)	There are too few seats for the group tickets
+座位分配發生錯誤：座位不足 (紙本票)	There are too few seats for the paper tickets
+無法取得預設票種，無法重置	Could not load the default ticket type to reset the selection
+您已取消本次訂購流程。原預計選擇的座位已釋出；如欲購買該場次，請重新進行選位。	Booking canceled. Your seats were released. Select seats again to book this showtime.
+無法取得 LINE Pay 訂單資訊，請稍後再試。	Could not load your LINE Pay order. Try again later.
+訂單資訊缺漏，無法取得金流網址	Order details are missing. Could not open the payment page.
+取得儲值網址失敗	Could not open the top-up page
+更新餘額失敗，請稍後再試。	Could not refresh your balance. Try again later.
+退款成功	Refund successful
+退款失敗	Refund failed
+退票後，此券將恢復「可使用」狀態，可於有效期限內重新進行購票。若票券逾期，將無法於線上使用，僅限臨櫃購票。	After a refund, this voucher becomes reusable until it expires. Expired vouchers can only be used at the cinema counter.
+取得信用卡列表失敗	Could not load saved credit cards
+信用卡號格式錯誤 (需為 16 碼數字)	Enter a 16-digit card number
+無效或系統不支援的卡號	Invalid or unsupported card number
+信用卡綁定成功	Credit card added
+您的信用卡已成功綁定！	Your credit card was added.
+信用卡已成功刪除	Credit card removed
+網路或系統錯誤	Network or system error
+讀取失敗\n	Could not load.\n
+資料格式錯誤	Unexpected data format
+生物辨識失敗	Biometric verification failed
+展開更多詳細資料	Show more details
+排隊等候中	Waiting in queue
+已取消排隊	Queue canceled
+處理中...	Processing…
+開通中...	Activating…
+訊息讀取中…	Loading messages…
+正在確認交易結果，請稍候...	Checking payment status…

@@ -1,4 +1,5 @@
 __pycache__/
 *.mpp
+!/releases/patches-*.mpp
 *.apk
 *.xapk

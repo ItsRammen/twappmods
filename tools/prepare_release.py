@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import re
+from shutil import copyfile
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +19,7 @@ def main():
     parser.add_argument("repository", help="GitHub owner/repo")
     parser.add_argument("asset", type=Path, help="Built patches-VERSION.mpp release asset")
     parser.add_argument("notes", type=Path, help="Markdown release notes")
+    parser.add_argument("--repository-asset", action="store_true", help="Store the bundle in the tagged repository tree")
     args = parser.parse_args()
 
     if not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", args.repository):
@@ -34,11 +36,19 @@ def main():
     version = f"v{match[1]}"
     repo_url = f"https://github.com/{args.repository}"
     release_url = f"{repo_url}/releases/tag/{version}"
+    download_url = f"{repo_url}/releases/download/{version}/{args.asset.name}"
+    if args.repository_asset:
+        relative_asset = Path("releases") / args.asset.name
+        bundled_asset = ROOT / relative_asset
+        bundled_asset.parent.mkdir(exist_ok=True)
+        if not bundled_asset.exists() or not args.asset.samefile(bundled_asset):
+            copyfile(args.asset, bundled_asset)
+        download_url = f"https://raw.githubusercontent.com/{args.repository}/refs/tags/{version}/{relative_asset.as_posix()}"
     metadata = {
         "version": version,
         "created_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"),
         "description": description,
-        "download_url": f"{repo_url}/releases/download/{version}/{args.asset.name}",
+        "download_url": download_url,
         "page_url": release_url,
     }
     readme = ROOT / "README.md"

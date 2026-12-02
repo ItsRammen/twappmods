@@ -1,7 +1,7 @@
 {
   "version": "v0.13.34",
-  "created_at": "2026-12-02T03:24:12",
+  "created_at": "2026-12-02T03:26:08",
   "description": "First TW App Translations release. Includes English translation, Clone app, and English app name for Vie Show Cinemas 1.0.5 ARM64 build 31.\n\nEnable **Experimental app versions** in Morphe Manager and supply the original split XAPK. The booking timeout button now reads **Start over** in English.",
-  "download_url": "https://github.com/ItsRammen/twappmods/releases/download/v0.13.34/patches-0.13.34.mpp",
+  "download_url": "https://raw.githubusercontent.com/ItsRammen/twappmods/refs/tags/v0.13.34/releases/patches-0.13.34.mpp",
   "page_url": "https://github.com/ItsRammen/twappmods/releases/tag/v0.13.34"
 }
